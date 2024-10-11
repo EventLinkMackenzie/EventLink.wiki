@@ -9,7 +9,7 @@ O **EventLink** é uma aplicação desenvolvida em Java com o objetivo de ser um
 > <br>
 > <br>
 > Beatriz Pimenta de Camargo - <a href="mailto:10428378@mackenzista.com.br">10428378@mackenzista.com.br</a> - RA: 10428378 <br>
-> Matheus Ricardo de Oliveira Silva - <a href="mailto:10418754@mackenzista.com.br">10418754@mackenzista.com.br</a> - RA: 10418754
+> Matheus Ricardo de Oliveira Silva - <a href="mailto:10418754@mackenzista.com.br">10418754@mackenzista.com.br</a> - RA: 10418754 <br>
 > Pedro Cavalcante Ferreira de Andrade - <a href="mailto:10418754@mackenzista.com.br">10408394@mackenzista.com.br</a> - RA: 10408394
 ![channels4_banner](https://github.com/user-attachments/assets/1021f93c-13a9-486a-8c5c-80624679bb57)
 
