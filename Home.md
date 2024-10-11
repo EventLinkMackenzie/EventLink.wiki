@@ -15,7 +15,7 @@ O **EventLink** é uma aplicação desenvolvida em Java com o objetivo de ser um
 
 ## Sumário
 
-1. [TG1 ‐ Cenário de negócio, Concepção do sistema e Modelo de caso de uso](https://github.com/FinanceLog/FinanceLog/wiki/TG1-%E2%80%90--Cen%C3%A1rio-de-neg%C3%B3cio,-Concep%C3%A7%C3%A3o-do-sistema-e-Modelo-de-caso-de-uso)
+1. [Protótipo](https://github.com/EventLinkMackenzie/EventLink/wiki/Prot%C3%B3tipo)
 
 
 
