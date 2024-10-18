@@ -1,4 +1,4 @@
-<h1> Protótipo Figma </h1> 
+<h1> Protótipo Frontend </h1> 
 
 <h2> Descrição 📃 </h2>
 Para esta aplicação, utilizamos o Figma para criar um protótipo que nos permitiu visualizar como seria o resultado da aplicação final. O protótipo serviu como uma ferramenta importante para a validação do design e da usabilidade, facilitando a identificação de melhorias antes do desenvolvimento.
