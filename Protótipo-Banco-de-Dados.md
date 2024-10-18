@@ -7,3 +7,5 @@ O Modelo Entidade Relacionamento (MER) é uma ferramenta fundamental na fase de 
 <h2> Modelo Lógico </h2>
 
 O modelo lógico detalha as chaves primárias (PK), que identificam de forma única cada registro, e as chaves estrangeiras (FK), que estabelecem relacionamentos entre tabelas. Ele também inclui os atributos das entidades e os tipos de dados, servindo como base para a implementação do banco de dados.
+
+<img src="https://github.com/user-attachments/assets/3f1f534c-cd35-4f4d-8d7c-92d7633ab27a" alt="Modelo Relacional">
