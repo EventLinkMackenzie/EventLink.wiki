@@ -15,7 +15,11 @@ O **EventLink** é uma aplicação desenvolvida em Java com o objetivo de ser um
 
 ## Sumário
 
-1. [Protótipo](https://github.com/EventLinkMackenzie/EventLink/wiki/Prot%C3%B3tipo)
+1. [Requisitos Funcionais](https://github.com/EventLinkMackenzie/EventLink/wiki/Requisitos-Funcionais)
+
+2. [Protótipação Frontend](https://github.com/EventLinkMackenzie/EventLink/wiki/Prototipa%C3%A7%C3%A3o-Frontend)
+
+3. [Protótipação Banco de Dados](https://github.com/EventLinkMackenzie/EventLink/wiki/Prot%C3%B3tipo-Banco-de-Dados)
 
 
 
