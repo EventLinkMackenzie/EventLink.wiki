@@ -3,7 +3,7 @@
 <h2> Descrição 📃 </h2>
 Desenvolvimento de uma aplicação web do tipo Single Page Application (SPA) utilizando Java com Spring no backend e um framework JavaScript, como React, no frontend. A aplicação terá áreas logadas e públicas, permitindo o gerenciamento de dados pelos usuários e acesso a informações relevantes para o público.
 
-<h2>Requisitos Obrigatórios</h2>
+<h2>Requisitos Obrigatórios 📌</h2>
 
 <h3>Backend</h3>
 <ul>
@@ -20,7 +20,7 @@ Desenvolvimento de uma aplicação web do tipo Single Page Application (SPA) uti
 </ul>
 
 
-<h2> Funcionalidades Esperadas </h2>
+<h2> Funcionalidades Esperadas 📈</h2>
 
 Usuários podem fazer login para acessar a área logada e editar/inserir dados.
 Área pública exibe informações geridas de forma clara e atrativa.
