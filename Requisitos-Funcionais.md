@@ -1,5 +1,3 @@
-<h1> Requisitos Funcionais</h1>
-
 <h2> Descrição 📃 </h2>
 Desenvolvimento de uma aplicação web do tipo Single Page Application (SPA) utilizando Java com Spring no backend e um framework JavaScript, como React, no frontend. A aplicação terá áreas logadas e públicas, permitindo o gerenciamento de dados pelos usuários e acesso a informações relevantes para o público.
 
